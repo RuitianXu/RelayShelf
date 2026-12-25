@@ -15,12 +15,16 @@ RelayShelf 是一个原生 macOS 菜单栏临时暂存架：把文件、文件�
 
 ## 构建
 
-需要 macOS 14+ 和 Swift 5.9+ 工具链。仓库根目录的 `RelayShelf.app` 可直接双击运行；也可以重新构建：
+需要 macOS 14+ 和 Swift 5.9+ 工具链。GitHub 仓库提供源码，不包含预编译的 `.app`。克隆仓库后，在项目根目录构建并启动：
 
 ```bash
+git clone https://github.com/RuitianXu/RelayShelf.git
+cd RelayShelf
 ./Scripts/build_app.sh
 open RelayShelf.app
 ```
+
+构建成功后，也可在 Finder 中双击根目录的 `RelayShelf.app`。
 
 `Scripts/build_app.sh` 会编译 Release、生成 bundle 并做本地 ad-hoc 签名。机器上只安装了 Command Line Tools 时也可以构建。
 
@@ -34,7 +38,7 @@ open RelayShelf.app
 
 ## 使用
 
-启动后浮窗出现在当前鼠标所在屏幕顶部，不激活其它应用。点击菜单栏图标可显示/隐藏、在全部屏幕显示、从剪贴板添加内容、打开设置或退出。
+启动后浮窗出现在当前鼠标所在屏幕的可用边缘，普通显示不主动抢占其他应用的焦点。点击菜单栏图标可显示/隐藏、在全部屏幕显示、从剪贴板添加内容、打开设置或退出。
 
 - **放置内容**：把文件、图片、链接或文字拖到浮窗；也可以点“粘贴剪贴板”。
 - **移动窗口**：拖动顶部标题区域，位置会在本次运行中记住。边缘手势再次召出时会贴回触发的屏幕边缘。
