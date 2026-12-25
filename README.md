@@ -70,3 +70,7 @@ Tests/                    核心单元测试
 Resources/                Info.plist 与应用图标
 Scripts/                  构建和检查脚本
 ```
+
+## 许可证
+
+RelayShelf 采用 [MIT License](LICENSE) 开源许可证。
