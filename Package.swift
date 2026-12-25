@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "RelayShelf",
     platforms: [
-        .macOS(.v13)
+        .macOS(.v14)
     ],
     products: [
         .library(name: "RelayShelfCore", targets: ["RelayShelfCore"]),
@@ -27,4 +27,3 @@ let package = Package(
         )
     ]
 )
-
